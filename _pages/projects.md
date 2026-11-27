@@ -25,7 +25,7 @@ redirect_from:
       </span>
     </div>
     <p class="project-card__desc">
-      A privacy-first tool that turns your iPhone Health export into a de-identified, interactive dashboard with optional, source-cited AI health suggestions. Everything runs locally, so your raw data never leaves your machine.
+      A privacy-first tool that cleans your iPhone Health export (units, duplicates, sensor glitches, naps), removes identifiers, and builds an interactive dashboard that calls something a pattern only when it clears a statistical test, with optional, source-cited AI suggestions. Everything runs locally, so your raw data never leaves your machine.
     </p>
     <p class="project-card__note">
       Interactive demo built from synthetic data with no real health information (<a href="/files/apple-health-demo-male.html" target="_blank" rel="noopener">2nd sample</a>).
