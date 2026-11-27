@@ -32,6 +32,27 @@ redirect_from:
 </div>
 
 
+<div class="project-card">
+  <a class="project-card__media" href="https://bingyumao.github.io/consider-it-picked/" target="_blank" rel="noopener">
+    <img src="/images/consider-it-picked.png" alt="Consider It Picked: a checkmark on a stack of cards, with the tagline Quick options for everyday choices" loading="lazy">
+  </a>
+  <div class="project-card__body">
+    <div class="project-card__head">
+      <h3 class="project-card__title">Consider It Picked</h3>
+      <span class="project-card__actions">
+        <a class="link-btn link-btn--accent" href="https://bingyumao.github.io/consider-it-picked/" target="_blank" rel="noopener"><i class="fas fa-play"></i> Demo</a>
+        <a class="link-btn" href="https://github.com/BingyuMao/consider-it-picked" target="_blank" rel="noopener"><i class="fab fa-github"></i> Repo</a>
+      </span>
+    </div>
+    <p class="project-card__desc">
+      A quick decision helper for everyday choices: pick Food or Workout and get a small set of relevant ideas. Cook from what is in your kitchen, browse dishes to eat out, or filter at-home workouts by type, time, level, and equipment. No account, quiz, or tracking; favorites stay in your browser, and it installs as an app and works offline.
+    </p>
+    <p class="project-card__note">
+      Live app, 122 dishes and 56 workouts. Photos come from Wikimedia Commons, each credited in the detail view.
+    </p>
+  </div>
+</div>
+
 ## Academic Projects
 
 <details markdown="1">
