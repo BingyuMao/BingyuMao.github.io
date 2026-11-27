@@ -55,6 +55,19 @@ summary::before {
 /* ----------------------------------------------------------------------------
    Project cards — compact horizontal media object (thumbnail left, text right)
    ---------------------------------------------------------------------------- */
+/* Cards in one group share the height of the tallest, at any screen width,
+   so projects with different amounts of text still line up. */
+.project-cards {
+  display: grid;
+  grid-auto-rows: 1fr;
+  gap: 1.4em;
+  margin-bottom: 1.4em;
+
+  .project-card {
+    margin-bottom: 0;
+  }
+}
+
 .project-card {
   display: flex;
   align-items: center;

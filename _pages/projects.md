@@ -10,6 +10,8 @@ redirect_from:
 
 ## Independent Projects
 
+<div class="project-cards">
+
 <div class="project-card">
   <a class="project-card__media" href="/files/apple-health-demo-female.html" target="_blank" rel="noopener">
     <img src="/images/apple-health-insights.gif" alt="Apple Health Insights — scrolling through the interactive dashboard" loading="lazy">
@@ -31,27 +33,26 @@ redirect_from:
   </div>
 </div>
 
-
 <div class="project-card">
   <a class="project-card__media" href="https://bingyumao.github.io/consider-it-picked/" target="_blank" rel="noopener">
-    <img src="/images/consider-it-picked.png" alt="Consider It Picked: a checkmark on a stack of cards, with the tagline Quick options for everyday choices" loading="lazy">
+    <img src="/images/consider-it-picked.gif" alt="Consider It Picked — choosing Workout, then Surprise Me, then opening one workout for its details" loading="lazy">
   </a>
   <div class="project-card__body">
     <div class="project-card__head">
       <h3 class="project-card__title">Consider It Picked</h3>
       <span class="project-card__actions">
-        <a class="link-btn link-btn--accent" href="https://bingyumao.github.io/consider-it-picked/" target="_blank" rel="noopener"><i class="fas fa-play"></i> Demo</a>
+        <a class="link-btn link-btn--accent" href="https://bingyumao.github.io/consider-it-picked/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Website</a>
         <a class="link-btn" href="https://github.com/BingyuMao/consider-it-picked" target="_blank" rel="noopener"><i class="fab fa-github"></i> Repo</a>
       </span>
     </div>
     <p class="project-card__desc">
-      A quick decision helper for everyday choices: pick Food or Workout and get a small set of relevant ideas. Cook from what is in your kitchen, browse dishes to eat out, or filter at-home workouts by type, time, level, and equipment. No account, quiz, or tracking; favorites stay in your browser, and it installs as an app and works offline.
-    </p>
-    <p class="project-card__note">
-      Live app, 122 dishes and 56 workouts. Photos come from Wikimedia Commons, each credited in the detail view.
+      A no-account, no-tracking decision helper for everyday choices. Pick Food or Workout and get a small set of relevant ideas: cook from what is in your kitchen, browse dishes to eat out, or filter at-home workouts by type, time, level, and equipment. Favorites stay in your browser, and it installs as an app that works offline.
     </p>
   </div>
 </div>
+
+</div>
+
 
 ## Academic Projects
 
